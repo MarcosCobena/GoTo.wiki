@@ -29,3 +29,24 @@ For each var *V* and label *L*:
 ### Programs
 
 Any finite succession of instructions whose last one isn't `Y = Y`.
+
+### Macros
+
+A macro is a program which makes a specific task.
+
+For example, GOTO allows conditional instructions asking whether a var is 0 but, could we turn such inconditional —i.e. independant of the value? Sure:
+
+```
+Z = Z + 1
+IF Z != 0 GOTO L
+```
+
+This' known as the GOTO macro. Then, how can we use it?
+
+Simply consider it as any other instruction within a program:
+
+```
+GOTO A
+Y = Y + 1
+[A] X = X + 1
+```
