@@ -1,4 +1,4 @@
-The entire language's based on the one showcased in Computational Models and Complexity, from the [Computer Science and Artificial Intelligence Department](http://www.cs.us.es/) at the University of Seville, more specifically the [Topic 1: Computational models](http://www.cs.us.es/cursos/mcc-2017/temas/tema-1-trans.pdf).
+The entire language's based on the one showcased in Computational Models and Complexity, from the [Computer Science and Artificial Intelligence Department](http://www.cs.us.es/) at the University of Seville, more specifically the [Topic 1: Computational models](http://www.cs.us.es/cursos/mcc-2017/temas/tema-1-trans.pdf) or [Topic 1: Computable algorithms and functions](http://www.cs.us.es/cursos/mcc-2017/temas/tema-1-trans.pdf).
 
 ### Vars
 
