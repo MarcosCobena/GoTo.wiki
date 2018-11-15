@@ -45,3 +45,13 @@ END
 - `signature` refers to a word followed by parameters,
   - parameters to ids which can represent vars or labels; and
 - `body` to a program as defined above, with the exception of using signature parameters instead of valid vars and labels
+
+```
+MACRO GOTO L
+Z = Z + 1
+IF Z != 0 GOTO L
+END
+
+GOTO E
+```
+*Example of `GOTO L` macro: when used at bottom, `L` param's replaced for the valid `E` label*
