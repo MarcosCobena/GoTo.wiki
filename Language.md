@@ -32,21 +32,16 @@ Any finite succession of instructions whose last one isn't `Y = Y`.
 
 ### Macros
 
-A macro is a program which makes a specific task.
+A macro is a program which makes a specific task. Programs can define macros at the top —i.e. prior using them. While a program's been compiled its macros are expanded (replaced) conforming a single program composed of above instructions.
 
-For example, GOTO allows conditional instructions asking whether a var is 0 but, could we turn such inconditional —i.e. independant of the value? Sure:
-
-```
-Z = Z + 1
-IF Z != 0 GOTO L
-```
-
-This' known as the GOTO macro. Then, how can we use it?
-
-Simply consider it as any other instruction within a program:
+Macros' instructions are defined in the following way:
 
 ```
-GOTO A
-Y = Y + 1
-[A] X = X + 1
+MACRO signature
+body
+END
 ```
+, where:
+- `signature` refers to a word followed by parameters,
+  - parameters to ids which can represent vars or labels; and
+- `body` to a program as defined above, with the exception of using signature parameters instead of valid vars and labels
