@@ -4,9 +4,14 @@ The entire language's based on the one showcased in Computational Models and Com
 
 Input: `X` (or `X1`), `X2`, `X3`, ..., `X8`; provided at startup
 
-Output: `Y`, by default set to 0
+Output: `Y`
 
 Aux.: `Z` (or `Z1`), `Z2`, `Z3`, ..., `Z8`
+
+All of them:
+
+- are set to 0 by default; and
+- work on [0, [Int32.MaxValue](https://docs.microsoft.com/dotnet/api/system.int32.maxvalue)], thus negative numbers aren't allowed by definition
 
 ### Labels
 
