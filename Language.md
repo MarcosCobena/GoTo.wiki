@@ -31,6 +31,22 @@ For each var *V* and label *L*:
   - being *K* a label different from `E`, and
   - *Instruction* any of the above
 
+### Comments
+
+Every string starting with semicolon `;` and ending with carriage return `\n` is considered a comment.
+
+Comments can be used in a whole line
+
+```
+; like this one
+```
+
+or, at the end of any other one
+
+```
+Y = Y + 1 ; like this other one
+```
+
 ### Programs
 
 Any finite succession of instructions whose last one isn't `Y = Y`.
